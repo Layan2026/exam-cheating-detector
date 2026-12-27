@@ -1,0 +1,8 @@
+,SVM (trained from scratch),TabPFN (pretrained),Difference (TabPFN - SVM)
+Accuracy,0.8826,0.8826,0.0
+Precision,1.0,1.0,0.0
+Recall,0.7389,0.7389,0.0
+F1 score,0.8498,0.8498,0.0
+RMSE,0.3426,0.3426,0.0
+AUC-ROC,0.8695,0.8695,0.0
+AUC-ROC (proba),0.8695,0.8669,-0.0026

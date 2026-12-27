@@ -1,0 +1,15 @@
+# GUI
+PySide6
+opencv-python
+dlib            # Windows: if this fails to build, use dlib-bin instead
+numpy
+pandas
+scikit-learn>=1.9   # the saved .pkl models were made with 1.8 and 1.9
+joblib
+# notebooks
+matplotlib
+jupyter
+# pretrained models (only needed to rebuild pretrained_models.json)
+# tabpfn
+# tabicl
+# tabdpt
